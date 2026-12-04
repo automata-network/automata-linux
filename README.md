@@ -1,9 +1,9 @@
-# Automata Linux v0.3.9-debug
+# Automata Linux v0.4.0-debug
 
-The debug image enables console logging and serial root access. Anyone with console access can read workload data and secrets. Use this image for debugging. Hardware attestation still requires hardware debug mode to be disabled. Workloads require manifest format 16. Use atakit CLI v0.7.9 for workloads that select allowed platforms.
+The debug image enables console logging and serial root access. Anyone with console access can read workload data and secrets. Use this image for debugging. Hardware attestation still requires hardware debug mode to be disabled. Workloads require manifest format 17. Use atakit CLI v0.7.9 (`305d323`) or newer.
 
 ```sh
-atakit image pull automata-linux:v0.3.9-debug
+atakit image pull automata-linux:v0.4.0-debug
 ```
 
 ## Supported machines
@@ -13,10 +13,11 @@ atakit image pull automata-linux:v0.3.9-debug
 | `aws-sev-snp` | `c6a.12xlarge`, `c6a.16xlarge`, `c6a.2xlarge`, `c6a.4xlarge`, `c6a.8xlarge`, `c6a.large`, `c6a.xlarge`, `m6a.2xlarge`, `m6a.4xlarge`, `m6a.8xlarge`, `m6a.large`, `m6a.xlarge` |
 | `azure-sev-snp` | `Standard_DC2as_v5`, `Standard_DC8ads_v5`, `Standard_DC8ads_v6` |
 | `azure-tdx` | `Standard_DC16eds_v6`, `Standard_DC2es_v6`, `Standard_DC4eds_v6` |
+| `gcp-sev` | `g4-standard-48` |
 | `gcp-sev-snp` | `n2d-standard-4` |
 | `gcp-tdx` | `c3-standard-176`, `c3-standard-176-lssd`, `c3-standard-22`, `c3-standard-22-lssd`, `c3-standard-4`, `c3-standard-4-lssd`, `c3-standard-44`, `c3-standard-44-lssd`, `c3-standard-8`, `c3-standard-8-lssd`, `c3-standard-88`, `c3-standard-88-lssd`, `c4-standard-144`, `c4-standard-16`, `c4-standard-192`, `c4-standard-2`, `c4-standard-24`, `c4-standard-32`, `c4-standard-4`, `c4-standard-48`, `c4-standard-8`, `c4-standard-96` |
 
-The signed measurement packs cover five profiles and 43 machine and firmware variants. Availability depends on provider region, quota and capacity. Each VM must satisfy the signed measurements and security attributes for its profile. The QEMU archive is for local development.
+The signed measurement packs cover six profiles and 44 machine and firmware variants (`gcp-sev` adds NVIDIA RTX PRO 6000 Blackwell on `g4-standard-48`). Availability depends on provider region, quota and capacity. Each VM must satisfy the signed measurements and security attributes for its profile. The QEMU archive is for local development.
 
 ## Verify the downloads
 
@@ -33,7 +34,7 @@ The verifier checks the archive hashes, signatures and release metadata. Before 
 
 ## Runtime settings
 
-CPU placement selects guest CPUs. Idle and frequency controls depend on what the provider exposes. Workloads can mark settings as required. The default and maximum open-file limit are 1,048,576. Local SSD is temporary, and RAID 0 provides no redundancy.
+Container images use Option A storage directly on `/atakit-portal/containers` (scaling with `--boot-disk-size`), while `baby-containers.image-store-size-mib` bounds retained baby-container images. CPU placement selects guest CPUs. Idle and frequency controls depend on what the provider exposes. The default and maximum open-file limit are 1,048,576.
 
 The release tag identifies this documentation. The image sources are private. Provenance records the original build revisions, binary hashes, and which measurements were directly observed or inferred. Build timestamps normalized to the Unix epoch support reproducibility.
 
