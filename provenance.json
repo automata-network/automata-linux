@@ -1,34 +1,34 @@
 {
   "schema": "automata-linux-release-provenance-v1",
-  "release": "v0.4.0-debug",
+  "release": "v0.4.1-debug",
   "publisher_fingerprint": "0xaef8fc89416f01494ec6534de68d30aab26d7598db8a05967b0ba7d3ecb259d2",
   "publisher_public_key": "0x04685f12ea338abcb3e42a407dcdc9f498300e5b93a7f7f6b9b7a13699ec07193438eccd5f978267445942f5398b81886b533adc082615de29807d73dc728a7af8",
-  "base_image_id": "0xbb1bdcb6c8d10f52d44fa674d7a652ab1a3f3e15306552c71a2f4d9ced4fc912",
-  "source_commit_scope": "Pinned v0.4.0 source commits.",
+  "base_image_id": "0x0dded6fb7bfe9e608f4258528f60e38176384aaf8b7755225d21a9c190ca85ab",
+  "source_commit_scope": "Pinned v0.4.1-debug source commits.",
   "original_build_source_commits": {
-    "atakit-suite": "f9728c7",
-    "atakit-portal": "49da3ba572bb3eb55c7f4521a598e4262ddbc4e1",
-    "atakit-ng": "305d323516cdd99f055c492fb1980149348deee3",
-    "atakit-imgbuild": "177a850b05f9036342887625ba50b46eb4c770ea",
-    "dev-baseimage-private": "26e33cc"
+    "atakit-suite": "989abe3db2d00279ad94a74dc7e1a8268ea0c33f",
+    "atakit-portal": "3c51cba0781e1037f54df79c641a69aeaf3282f1",
+    "atakit-ng": "c4a1e6377e3f673619397670571387fdde5449c9",
+    "atakit-imgbuild": "2d2ea3a3d3368362d5b8ebc13389629c9c3f3810",
+    "dev-baseimage-private": "a4e0b3e6c522e38cd4d640d93b340cf1e1d03e64"
   },
   "original_embedded_component_source_commits": {
-    "atakit-core": "305d323516cdd99f055c492fb1980149348deee3",
-    "atakit-portal": "49da3ba572bb3eb55c7f4521a598e4262ddbc4e1",
+    "atakit-core": "fd8a9a2ec57cc6f41932156b55572f15d1280cde",
+    "atakit-portal": "3c51cba0781e1037f54df79c641a69aeaf3282f1",
     "atakit-prover": "530009437be76bf8776ada99244c0bb877bc00f8",
-    "atakit-imgprep": "25c83c4de98bafbe06c3b575361dc09cab41a02e"
+    "atakit-imgprep": "0f848bf4c36963cc95d2947cfcbe88d88c3811a2"
   },
   "kernel_release": "7.3.7-automata-v040",
   "verification_cli": {
-    "version": "0.7.9",
-    "source_commit": "305d323516cdd99f055c492fb1980149348deee3",
-    "linux_amd64_sha256": "27afe3590a8d88925948354b723c81d33d9d1c9f1b9231374b73d24c107dfd83"
+    "version": "0.8.1",
+    "source_commit": "c4a1e6377e3f673619397670571387fdde5449c9",
+    "linux_amd64_sha256": "cc7dadb423a383dc0ab6f8f0efd1e19928b5b6d7e88fa1d8b363aa9836dea3f7"
   },
   "embedded_components": {
-    "portal_sha256": "1a46e7194384db81cb463d9cdbd612c8da7ef91197a75aab7feedb2fb4b2ea27",
+    "portal_sha256": "cdfcf327f845cb166f39fc013ebb6be5856f62223948643e7678979634d6d452",
     "prover_sha256": "0b4b706020e1cc523e0bfab565108fda2afbc95136b5bff48a15e66fe1b371d8",
     "kernel_img_sha256": "eb395875f321e2d179818581d2ec8b12a9688477f28c3618d979ffc771cc6519",
-    "disk_sha256": "ecacb7738a4e57d40395654747f750fa22d60372749bf1d675d37673aec5048b",
+    "disk_sha256": "1883adddcfb281ff7104c80a9c4e9ed2991a2d816f55a2db86fc2c2eec5d7202",
     "required_workload_format": 17
   },
   "measurement_pack_revision": 1,
@@ -120,7 +120,7 @@
         }
       ],
       "cloud": "aws",
-      "id": "0x97e88951feebb610b604980b1fa65003af338e81eff9ac12c2f85f810fe4d909",
+      "id": "0x37e5734e1ffee2850cad7660cf364b7d330c47106aa6a7a4c3e928b7ae6a6132",
       "invariant_pcrs256": [],
       "invariant_pcrs384": [
         {
@@ -136,7 +136,7 @@
           "pcr_index": 3
         },
         {
-          "comparison": "0x000000000000000000000000000000000000000000000000000000000000000071a584c156208ecaac201dc176ddb1f2c40779d03eed2a5c3893bcc80bca8c08a57b783ede9210649f93615d7109ee8900000000000000000000000000000000",
+          "comparison": "0x000000000000000000000000000000000000000000000000000000000000000006c016a37312a0f37a2402ab1ffaacc924ac241a96baadcf18fe019224790bfb821d72395d86c5f93d5bc2320ef86bb700000000000000000000000000000000",
           "pcr_index": 4
         },
         {
@@ -148,11 +148,11 @@
           "pcr_index": 7
         },
         {
-          "comparison": "0x000000000000000000000000000000000000000000000000000000000000000068e6aa0e62aa96751c86066e05674e18ba7dccddfd8d9ce1b65aa5fe20dc644d0c5710f7a9a05b8899177286d43d7acb00000000000000000000000000000000",
+          "comparison": "0x00000000000000000000000000000000000000000000000000000000000000009b3d66ad9c18184f63e3e7b40be4886ffe9a5e3a99a8c79b04c352fbe1deca45f23c13568757385ab9d7de1adc04c90600000000000000000000000000000000",
           "pcr_index": 9
         },
         {
-          "comparison": "0x00000000000000000000000000000000000000000000000000000000000000008545f91c8b50b147855278d539591e684acbe62e69618dbf25ef81e760f998405c7c2544a8db893c82f9bc8dace0201500000000000000000000000000000000",
+          "comparison": "0x00000000000000000000000000000000000000000000000000000000000000004b2e57620305f389a587dd74b946c91a70ed9c27f03584390e70ba5eac6a1c6418aabf7eabda0f4ef9f69cffddd6ce3000000000000000000000000000000000",
           "pcr_index": 11
         }
       ],
@@ -162,7 +162,7 @@
       "variants": [
         {
           "attributes": [],
-          "id": "0xf431221dd2cb164bc2916705b874e08b7bd4e7a21014c9cd36ef097de006c31d",
+          "id": "0xcabd5014f6d99347aa1473fa43b2a177201f1ab2173abf91ec2d81afb158a84c",
           "machine_types": [
             "c6a.12xlarge"
           ],
@@ -177,7 +177,7 @@
         },
         {
           "attributes": [],
-          "id": "0x8dbc5d46eb6f7e6886cf364049e36d7c5a26fe6973ffe7de0164fe516f6ce7a6",
+          "id": "0x24aaaca4f9b036ef172be15c8f3deb0cd1d5044a200b952c48e53885cd70873e",
           "machine_types": [
             "c6a.16xlarge"
           ],
@@ -192,7 +192,7 @@
         },
         {
           "attributes": [],
-          "id": "0xcd23159f0f20b5216eee6522517c60016c1a0229aa0a6539f57d79b16d5fb7f3",
+          "id": "0xefbd0f407864ac16e359f3cd23317f2e44f027c1b871a658c0c46d6abf57e12f",
           "machine_types": [
             "c6a.2xlarge"
           ],
@@ -207,7 +207,7 @@
         },
         {
           "attributes": [],
-          "id": "0x1a754f4a6fa0b7de18d6c67efa8a64ba700e85652ed28453ac9058c00ff378b0",
+          "id": "0xf9bc4a5c16f46ec4646de65f03bb8a447eb138e5dfeabcfa45a5fd207b1a1242",
           "machine_types": [
             "c6a.4xlarge"
           ],
@@ -222,7 +222,7 @@
         },
         {
           "attributes": [],
-          "id": "0xc4b68714cbf2678de87db6fca9daca83f6fd7781f252a890aa00a6c882ba0f00",
+          "id": "0xffadaa23f83a87dc53b9706c27e520d73aa2745a4b8809ef9c7f80399082b572",
           "machine_types": [
             "c6a.8xlarge"
           ],
@@ -237,7 +237,7 @@
         },
         {
           "attributes": [],
-          "id": "0xb0f8062c0a996a5c859b8d2ec1a78d4256004b1b330afcd39a6299840f28eb06",
+          "id": "0x02c27423969ceaf31fe9251d9e432c67f43cc8fadfe6cbf312456c18d31692b5",
           "machine_types": [
             "c6a.large"
           ],
@@ -252,7 +252,7 @@
         },
         {
           "attributes": [],
-          "id": "0x44a3ad81472b91c75a7d4cfd2ef324e656eb63365654c47e01f16eb206d064e0",
+          "id": "0x133a72a14be3f51cbfa4f14cdd2c283b8b523f957a604f3e0f1f3be0ee26398e",
           "machine_types": [
             "c6a.xlarge"
           ],
@@ -267,7 +267,7 @@
         },
         {
           "attributes": [],
-          "id": "0xc811e714ce20af172a6715e07df49deea0efdca62c3b758d30151cebf514eae9",
+          "id": "0x27f13cc2206987a9ea929d07bf2ecaf5c58e195e7b053a33e2ffc035acb3054e",
           "machine_types": [
             "m6a.2xlarge"
           ],
@@ -282,7 +282,7 @@
         },
         {
           "attributes": [],
-          "id": "0xce2664bdd2e5e0095076d403b2e0da9bebb9a7c4902805c1fb2ede598a7e1b0e",
+          "id": "0x1007a320411ec9d7c804cac4a8e76d248cdfe348273deb35585fe1ac511c2d78",
           "machine_types": [
             "m6a.4xlarge"
           ],
@@ -297,7 +297,7 @@
         },
         {
           "attributes": [],
-          "id": "0x5f6bb340a57ce3e83787adfab7dc0ae1658f203aee22ef626e4f1d428d3d7073",
+          "id": "0x88e19db83b6c57eec09298168b42d41303a02be140f12c7c6b6b253307351a24",
           "machine_types": [
             "m6a.8xlarge"
           ],
@@ -317,7 +317,7 @@
               "value": "production"
             }
           ],
-          "id": "0xc2cebce2bc73625dea5c472da0365e9f90e5a2dec3023d9c9b20ab7194a3949e",
+          "id": "0x43614d0b936d15a381b3bbb2f06002fd52bf477683095aa46f6366ce5347da5c",
           "machine_types": [
             "m6a.large"
           ],
@@ -332,7 +332,7 @@
         },
         {
           "attributes": [],
-          "id": "0x7e76a1dbe0ed2d881f6a640e511339034251d84596f1c4ca3a144fc2420fe1d9",
+          "id": "0x226a4af953d6d15d2b76c82ffdca3ac8bb21260d29b64c69bbea1dc575f6f50c",
           "machine_types": [
             "m6a.xlarge"
           ],
@@ -383,18 +383,18 @@
         }
       ],
       "cloud": "azure",
-      "id": "0xaf9e2276a76b0b50a07a5da8f2261758a633ff056f2de93ca74cedb9d32e6bea",
+      "id": "0x74effeb756b80f2a0e1015ff97bafb9cccd9e4269961776ab5c62d424f670e8d",
       "invariant_pcrs256": [
         {
-          "comparison": "0x0000000000000000000000000000000000000000000000000000000000000000758156120d9cee7a3d12c3aae83c2f5db85b5b1dfa148ea34d076cfc8da9e194",
+          "comparison": "0x0000000000000000000000000000000000000000000000000000000000000000ace5b3b694a32a1b1306d86679247b778794c760caa693ed30e4c921745983cc",
           "pcr_index": 4
         },
         {
-          "comparison": "0x0000000000000000000000000000000000000000000000000000000000000000c89ea4df0775b4f2adc11930bffe5a7ecb1d4eec526099f015bc5e21222c55b1",
+          "comparison": "0x000000000000000000000000000000000000000000000000000000000000000034d69d45f33d5fd85432666c8c9cef66f321076334fac81c6def2e44d591f960",
           "pcr_index": 9
         },
         {
-          "comparison": "0x00000000000000000000000000000000000000000000000000000000000000008d539bbc833836ee89441f872ad4bd937ad1955a16180fdc49d0447a9452fbf2",
+          "comparison": "0x0000000000000000000000000000000000000000000000000000000000000000cba0c51398238491efa03498be2442e3b5013372c80bfb71b66249b150bbfc82",
           "pcr_index": 11
         }
       ],
@@ -410,7 +410,7 @@
               "value": "production"
             }
           ],
-          "id": "0x5b8a6c89829af5c03db9c950b0cf626fcd9ba7c62f9d498e593bde4cadb10510",
+          "id": "0xfb511df0209fd06dddba92076a3342d238f7880177bb0554ab70ca59e12bc8dc",
           "machine_types": [
             "Standard_DC2as_v5"
           ],
@@ -442,7 +442,7 @@
               "value": "production"
             }
           ],
-          "id": "0x06b759768ef530fba8f59153461aae920d3842fbd94d33c943bcd8edb24bba4e",
+          "id": "0x6c5c0a2d4eef65bcf6bb5e6b9bb28797daca115039a14efa23d90a2f444402ec",
           "machine_types": [
             "Standard_DC2as_v5"
           ],
@@ -469,7 +469,7 @@
         },
         {
           "attributes": [],
-          "id": "0x65ee3c5213e63138a4f9f22c1a2e89b6b539e4906aafd9fe1eb02f9063012ef6",
+          "id": "0x6e51aac3029c0f0535b490607f2db1b5bf4155cc9ddd578da685c355d70900f7",
           "machine_types": [
             "Standard_DC8ads_v5"
           ],
@@ -496,7 +496,7 @@
         },
         {
           "attributes": [],
-          "id": "0x7552d31e8089ddc32a49be173bc1f7bca70882ad30085f3471f4ee2c6fc62169",
+          "id": "0x0b5ba24e98e8ba31fd3f4d3f645f32d928e0ea9b6227e75c81e517e87fb8ce3a",
           "machine_types": [
             "Standard_DC8ads_v5"
           ],
@@ -523,7 +523,7 @@
         },
         {
           "attributes": [],
-          "id": "0x94681a31a1dfe02c4d4ed8384196a1ef961ea6d838f37982b07c810793b8a200",
+          "id": "0xb94314142b3790506cbe738a94a5c99e3e15b2ff3311a3419f05e17b9c68d20c",
           "machine_types": [
             "Standard_DC8ads_v6"
           ],
@@ -573,18 +573,18 @@
         }
       ],
       "cloud": "azure",
-      "id": "0xff71e865629c1f5d29cef335ca75a53ee06d0f4febdf8fee5225ff62e1ff4748",
+      "id": "0x84a6ffaa6daf6ce342cb9afb003432af8578f8d794a9184e79c3302085947207",
       "invariant_pcrs256": [
         {
-          "comparison": "0x0000000000000000000000000000000000000000000000000000000000000000758156120d9cee7a3d12c3aae83c2f5db85b5b1dfa148ea34d076cfc8da9e194",
+          "comparison": "0x0000000000000000000000000000000000000000000000000000000000000000ace5b3b694a32a1b1306d86679247b778794c760caa693ed30e4c921745983cc",
           "pcr_index": 4
         },
         {
-          "comparison": "0x0000000000000000000000000000000000000000000000000000000000000000c89ea4df0775b4f2adc11930bffe5a7ecb1d4eec526099f015bc5e21222c55b1",
+          "comparison": "0x000000000000000000000000000000000000000000000000000000000000000034d69d45f33d5fd85432666c8c9cef66f321076334fac81c6def2e44d591f960",
           "pcr_index": 9
         },
         {
-          "comparison": "0x00000000000000000000000000000000000000000000000000000000000000008d539bbc833836ee89441f872ad4bd937ad1955a16180fdc49d0447a9452fbf2",
+          "comparison": "0x0000000000000000000000000000000000000000000000000000000000000000cba0c51398238491efa03498be2442e3b5013372c80bfb71b66249b150bbfc82",
           "pcr_index": 11
         }
       ],
@@ -595,7 +595,7 @@
       "variants": [
         {
           "attributes": [],
-          "id": "0x0d8f969b1fa6f09b01dd228c3a55be4f6d27e6e72c97bf4bdd969a4cd27b40b2",
+          "id": "0x1ed0c663d4a8395e78818c48cfa7d42a019c76ef7c86176cebf45d11f947fb6a",
           "machine_types": [
             "Standard_DC16eds_v6"
           ],
@@ -627,7 +627,7 @@
               "value": "production"
             }
           ],
-          "id": "0x9fcb6950fb239abbbdf6b064ea97804d49c2bfcf2f6838e2333b533fd58a0a10",
+          "id": "0x9cd5d92202f2419c46f7397a0bffb31666ae4b3b8a7508482700b7dcf64dd87b",
           "machine_types": [
             "Standard_DC2es_v6"
           ],
@@ -654,7 +654,7 @@
         },
         {
           "attributes": [],
-          "id": "0x8621bf5deaefc204b529e0bc58a942f2a32beb765830eabf64f6a3d059608c04",
+          "id": "0xa35609945f665fb9467e95c193154ba39ea16bba1e23a3dcf135cc6d6bfa6c3f",
           "machine_types": [
             "Standard_DC4eds_v6"
           ],
@@ -693,18 +693,18 @@
         }
       ],
       "cloud": "gcp",
-      "id": "0xa064e515faa80ce1b84140470f08bc3e69a0620620575ed06a733206adc135f3",
+      "id": "0x46e027590511d543906a22a5388f736b519ffa3fcbb9c0d50be386ba0581064a",
       "invariant_pcrs256": [
         {
-          "comparison": "0x0000000000000000000000000000000000000000000000000000000000000000758156120d9cee7a3d12c3aae83c2f5db85b5b1dfa148ea34d076cfc8da9e194",
+          "comparison": "0x0000000000000000000000000000000000000000000000000000000000000000ace5b3b694a32a1b1306d86679247b778794c760caa693ed30e4c921745983cc",
           "pcr_index": 4
         },
         {
-          "comparison": "0x0000000000000000000000000000000000000000000000000000000000000000c89ea4df0775b4f2adc11930bffe5a7ecb1d4eec526099f015bc5e21222c55b1",
+          "comparison": "0x000000000000000000000000000000000000000000000000000000000000000034d69d45f33d5fd85432666c8c9cef66f321076334fac81c6def2e44d591f960",
           "pcr_index": 9
         },
         {
-          "comparison": "0x00000000000000000000000000000000000000000000000000000000000000008d539bbc833836ee89441f872ad4bd937ad1955a16180fdc49d0447a9452fbf2",
+          "comparison": "0x0000000000000000000000000000000000000000000000000000000000000000cba0c51398238491efa03498be2442e3b5013372c80bfb71b66249b150bbfc82",
           "pcr_index": 11
         }
       ],
@@ -715,7 +715,7 @@
       "variants": [
         {
           "attributes": [],
-          "id": "0xd45a33340eba52591747e0215d2623c0066398a7148bf765c7b1b1e28f7f0de8",
+          "id": "0xa5f75b677a7eb83a72fd5bdc38eb7d59d5cc60d5a867fe6b74cb9ea68d832cb9",
           "machine_types": [
             "g4-standard-48"
           ],
@@ -778,18 +778,18 @@
         }
       ],
       "cloud": "gcp",
-      "id": "0x9a8d4a0ee79c3b0e7c677ffb7c12ccee0a37f15931620f5cd90313ced1cf8cac",
+      "id": "0x4920eb112c1be2397e963c85973e5c5f18599ce07b8511020e3cd1c19fdd2a18",
       "invariant_pcrs256": [
         {
-          "comparison": "0x0000000000000000000000000000000000000000000000000000000000000000758156120d9cee7a3d12c3aae83c2f5db85b5b1dfa148ea34d076cfc8da9e194",
+          "comparison": "0x0000000000000000000000000000000000000000000000000000000000000000ace5b3b694a32a1b1306d86679247b778794c760caa693ed30e4c921745983cc",
           "pcr_index": 4
         },
         {
-          "comparison": "0x0000000000000000000000000000000000000000000000000000000000000000c89ea4df0775b4f2adc11930bffe5a7ecb1d4eec526099f015bc5e21222c55b1",
+          "comparison": "0x000000000000000000000000000000000000000000000000000000000000000034d69d45f33d5fd85432666c8c9cef66f321076334fac81c6def2e44d591f960",
           "pcr_index": 9
         },
         {
-          "comparison": "0x00000000000000000000000000000000000000000000000000000000000000008d539bbc833836ee89441f872ad4bd937ad1955a16180fdc49d0447a9452fbf2",
+          "comparison": "0x0000000000000000000000000000000000000000000000000000000000000000cba0c51398238491efa03498be2442e3b5013372c80bfb71b66249b150bbfc82",
           "pcr_index": 11
         }
       ],
@@ -805,7 +805,7 @@
               "value": "production"
             }
           ],
-          "id": "0x12f747105e6ac68bb298ef4070d6612363d9db38e6180c8edfd2e385ed4c6c76",
+          "id": "0x1773f730d0d68cc08d494e1806249bf8def7b5be04c4329bf353a5a24d83d4f1",
           "machine_types": [
             "n2d-standard-4"
           ],
@@ -863,10 +863,10 @@
         }
       ],
       "cloud": "gcp",
-      "id": "0x4fdaead6f83de136c70df6888191a740b428e3b955ed6ef55090db677895993b",
+      "id": "0x00a541bdb0376e7ab9db2095a1116ac842a72941cfe5040cc3b679e5d3a83d05",
       "invariant_pcrs256": [
         {
-          "comparison": "0x00000000000000000000000000000000000000000000000000000000000000030000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000000300000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000c0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000001df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000001e59e104fd9e895aa0cbb81ef83d81e20aa0baa32985ae415f2b2447aa4d3c9de",
+          "comparison": "0x00000000000000000000000000000000000000000000000000000000000000030000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000000300000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000c0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000001df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000001f1c00cd8b675a1b4e3d7529bbbea96bdfb874fa14d5bb839c0027714de8ba9d7",
           "pcr_index": 2
         },
         {
@@ -874,11 +874,11 @@
           "pcr_index": 4
         },
         {
-          "comparison": "0x0000000000000000000000000000000000000000000000000000000000000000c89ea4df0775b4f2adc11930bffe5a7ecb1d4eec526099f015bc5e21222c55b1",
+          "comparison": "0x000000000000000000000000000000000000000000000000000000000000000034d69d45f33d5fd85432666c8c9cef66f321076334fac81c6def2e44d591f960",
           "pcr_index": 9
         },
         {
-          "comparison": "0x00000000000000000000000000000000000000000000000000000000000000008d539bbc833836ee89441f872ad4bd937ad1955a16180fdc49d0447a9452fbf2",
+          "comparison": "0x0000000000000000000000000000000000000000000000000000000000000000cba0c51398238491efa03498be2442e3b5013372c80bfb71b66249b150bbfc82",
           "pcr_index": 11
         }
       ],
@@ -889,7 +889,7 @@
       "variants": [
         {
           "attributes": [],
-          "id": "0x9da581721eb8b55de498048f2e55f45c658222771ece27fa7090d36b60e79759",
+          "id": "0x29bb7d90a657ba090f4e8f8de9928d0e4440fffe621540061624161bced73b67",
           "machine_types": [
             "c3-standard-176"
           ],
@@ -920,7 +920,7 @@
         },
         {
           "attributes": [],
-          "id": "0x50cbc809b4293b0a2bc148500f5fbd95c85b8efaa26ed57403405966d6b4b92f",
+          "id": "0x5a617c01aab1ef5011dbb21c76db2e0e6bb4315bdf04b4cb4e64560a9e64d572",
           "machine_types": [
             "c3-standard-176-lssd"
           ],
@@ -951,7 +951,7 @@
         },
         {
           "attributes": [],
-          "id": "0x9c6b00c77177bec80d9a55f7364a11901441f86edab7473f522ba7b3764855b3",
+          "id": "0xd412fad123d5cf240c5646dfa68bc2a9e879c37e67afccdd7475bc526f950759",
           "machine_types": [
             "c3-standard-22"
           ],
@@ -982,7 +982,7 @@
         },
         {
           "attributes": [],
-          "id": "0xbf66843d12bb7a50bc7c3f905f2d6188a95b3ddf8d065fbfc8cdd04476c17ccf",
+          "id": "0xfb2ab2212f127475d1a1134c7805c407f2e58f4f468cf42b2264ea163d4a50f0",
           "machine_types": [
             "c3-standard-22-lssd"
           ],
@@ -1018,7 +1018,7 @@
               "value": "production"
             }
           ],
-          "id": "0xaa338665c68e3837d12b9146b355a4b76ca9cd175fe060a1665f43623b54a45c",
+          "id": "0x2cfd44f28535c6ce52d4f0635eb822d9ef86f84c61e7c54d623a4bbe327423f7",
           "machine_types": [
             "c3-standard-4"
           ],
@@ -1049,7 +1049,7 @@
         },
         {
           "attributes": [],
-          "id": "0x2b723707b1ba0b843531e70d16a5868605f5ff968ae0c6876cd471e3c6e6e54b",
+          "id": "0x8ff612fe2a0a6fbc4b38775d606fdad57f75c51663edc10977332abfe8ed77b8",
           "machine_types": [
             "c3-standard-4-lssd"
           ],
@@ -1080,7 +1080,7 @@
         },
         {
           "attributes": [],
-          "id": "0xb5d677e50520a5f5090b8cef97f71435af446d964348a32a6ddbfc12e3bb3819",
+          "id": "0x45e9f6a2525191de877817be86b75638d0b223d4af57f5551f9d36f2a482bc38",
           "machine_types": [
             "c3-standard-44"
           ],
@@ -1111,7 +1111,7 @@
         },
         {
           "attributes": [],
-          "id": "0xb87f2073314953996c0b080508120856c3be95cbddcd19ff309c2978c2b1ce42",
+          "id": "0x11e35add98fa35e621acc9f857771dae38c0defb3b4fd80899705a87c7cbe169",
           "machine_types": [
             "c3-standard-44-lssd"
           ],
@@ -1142,7 +1142,7 @@
         },
         {
           "attributes": [],
-          "id": "0x2f60b8a50cc5b52d3754a1015aba7404bc7369c8aef04d96b7521b0cd050fde1",
+          "id": "0x00d84715f29343b1cb4f344dd7c01c5bff7cf975b755670ceee5b10d1e009473",
           "machine_types": [
             "c3-standard-8"
           ],
@@ -1173,7 +1173,7 @@
         },
         {
           "attributes": [],
-          "id": "0x32c1fba9d6e9c1ff9e5af04806968ec45274e8c9ebbbad11f643be3043df7266",
+          "id": "0xbd90b4804810ba099711de7a1bd128618ec4c85198f49d23ac1e8e68373358f7",
           "machine_types": [
             "c3-standard-8-lssd"
           ],
@@ -1204,7 +1204,7 @@
         },
         {
           "attributes": [],
-          "id": "0x0898ff90cdc367210baa001be1067178a48778ad996ce147f97dee69190dc2f9",
+          "id": "0x158371c4c12983df37e9d803f6a3512c58bab0081dbb6239eb0141dcb282027c",
           "machine_types": [
             "c3-standard-88"
           ],
@@ -1235,7 +1235,7 @@
         },
         {
           "attributes": [],
-          "id": "0x351c86df9d751e2e3dd507e765437be4b4e17744060d22b71df793ce9cca258c",
+          "id": "0x02d85285d7faba85e594ec0eb489e3f2b60d225cc19f56312b97c32082f98eb3",
           "machine_types": [
             "c3-standard-88-lssd"
           ],
@@ -1266,7 +1266,7 @@
         },
         {
           "attributes": [],
-          "id": "0xb2f7fa63512eba95c0efef5f64c6b4914cf8d63001beb665a88b81a60219ffbb",
+          "id": "0xca6042fe287022ec424d9d8bd2b54e760025ffd19f8a96a65754203e44bd7890",
           "machine_types": [
             "c4-standard-144"
           ],
@@ -1297,7 +1297,7 @@
         },
         {
           "attributes": [],
-          "id": "0x48c2bb5b84b7d2c2748c492eb83c38ab2607ff0d9a2757feb4cfa7586bb1f48a",
+          "id": "0xee6a28c576b3de10798177fb3afab10fca897c6f3605c852eca7db795fb0fb3c",
           "machine_types": [
             "c4-standard-16"
           ],
@@ -1328,7 +1328,7 @@
         },
         {
           "attributes": [],
-          "id": "0x1d6d42be67b04c4506d2d13d8d660b626325560d660199e106ea63aa78a63252",
+          "id": "0x15a18ea635e7d6eef1bbb627dc28cbd36dfa07bd73d79958190be2218d84f33b",
           "machine_types": [
             "c4-standard-192"
           ],
@@ -1359,7 +1359,7 @@
         },
         {
           "attributes": [],
-          "id": "0xe0e1f44152f8caf279dd6abd80469ab1283be100e88d53b9050d2e8996e64e2e",
+          "id": "0x0fa8ea93631f2ea0e2c59326c5d7047b34a2517e883bc0c9242385e7c7f6cdb2",
           "machine_types": [
             "c4-standard-2"
           ],
@@ -1390,7 +1390,7 @@
         },
         {
           "attributes": [],
-          "id": "0x969baea868ba4659923d6b3143530e7adf320cfbbf75c249903ae2063ad4bcd9",
+          "id": "0x559ed7747db9061726df2615f03bf0318aac825b43438e2952acf55d09a87574",
           "machine_types": [
             "c4-standard-24"
           ],
@@ -1421,7 +1421,7 @@
         },
         {
           "attributes": [],
-          "id": "0x692defe3a8329446ce5627a10129a53d1c864c1facbdc5b2322b963ae063fbff",
+          "id": "0x94ccff83907d5c20369828c24bf69b842c65e0a83fd93c6c536d3a0c0d1007eb",
           "machine_types": [
             "c4-standard-32"
           ],
@@ -1452,7 +1452,7 @@
         },
         {
           "attributes": [],
-          "id": "0xcd0301809b27ffadd4711120aef17fadc9e601a86709f010a4ce8ef281b30812",
+          "id": "0x3db6693174cf189977c310ac8766a16ddde156d99a8ae292143246f3385e0d75",
           "machine_types": [
             "c4-standard-4"
           ],
@@ -1483,7 +1483,7 @@
         },
         {
           "attributes": [],
-          "id": "0xf13364aeee67d5fc2566d70cbe1c988bbf01912e8f981a42f2224ad2bf92fe9d",
+          "id": "0xd3a3265b0e0ec83ddc4d9acae48f8ed6c23d2b18cf10d959dd58eda641a8b5f8",
           "machine_types": [
             "c4-standard-48"
           ],
@@ -1514,7 +1514,7 @@
         },
         {
           "attributes": [],
-          "id": "0xf677a9136b0536b63515221ad3c2e362412e21db00e252ffd2a665c3c315062d",
+          "id": "0xce7b8026b2e18d75cb8ca3e60bd81d7c941265fa8651e8ac602c94d275025b34",
           "machine_types": [
             "c4-standard-8"
           ],
@@ -1545,7 +1545,7 @@
         },
         {
           "attributes": [],
-          "id": "0x2f21b1cbe908c06e5f939768489dc31ccf918323b473a42c0e1ccfe02ac2b679",
+          "id": "0x0e522de3522c52b3e7fefd5fe06164208cdb101a53bee1068ebec05c3d7d6535",
           "machine_types": [
             "c4-standard-96"
           ],
@@ -1581,110 +1581,109 @@
     "aws-sev-snp": {
       "measured_variants": [],
       "derived_variants": {
-        "c6a.12xlarge": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c6a.16xlarge": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c6a.2xlarge": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c6a.4xlarge": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c6a.8xlarge": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c6a.large": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c6a.xlarge": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "m6a.2xlarge": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "m6a.4xlarge": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "m6a.8xlarge": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "m6a.large": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "m6a.xlarge": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware."
+        "c6a.12xlarge": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on AWS us-east-2 c6a.xlarge (62/62 checks) and m6a.large (64/64 checks with on-chain SP1 ZK + NitroTPM session rotation + verifierd).",
+        "c6a.16xlarge": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on AWS us-east-2 c6a.xlarge (62/62 checks) and m6a.large (64/64 checks with on-chain SP1 ZK + NitroTPM session rotation + verifierd).",
+        "c6a.2xlarge": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on AWS us-east-2 c6a.xlarge (62/62 checks) and m6a.large (64/64 checks with on-chain SP1 ZK + NitroTPM session rotation + verifierd).",
+        "c6a.4xlarge": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on AWS us-east-2 c6a.xlarge (62/62 checks) and m6a.large (64/64 checks with on-chain SP1 ZK + NitroTPM session rotation + verifierd).",
+        "c6a.8xlarge": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on AWS us-east-2 c6a.xlarge (62/62 checks) and m6a.large (64/64 checks with on-chain SP1 ZK + NitroTPM session rotation + verifierd).",
+        "c6a.large": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on AWS us-east-2 c6a.xlarge (62/62 checks) and m6a.large (64/64 checks with on-chain SP1 ZK + NitroTPM session rotation + verifierd).",
+        "c6a.xlarge": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on AWS us-east-2 c6a.xlarge (62/62 checks) and m6a.large (64/64 checks with on-chain SP1 ZK + NitroTPM session rotation + verifierd).",
+        "m6a.2xlarge": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on AWS us-east-2 c6a.xlarge (62/62 checks) and m6a.large (64/64 checks with on-chain SP1 ZK + NitroTPM session rotation + verifierd).",
+        "m6a.4xlarge": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on AWS us-east-2 c6a.xlarge (62/62 checks) and m6a.large (64/64 checks with on-chain SP1 ZK + NitroTPM session rotation + verifierd).",
+        "m6a.8xlarge": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on AWS us-east-2 c6a.xlarge (62/62 checks) and m6a.large (64/64 checks with on-chain SP1 ZK + NitroTPM session rotation + verifierd).",
+        "m6a.large": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on AWS us-east-2 c6a.xlarge (62/62 checks) and m6a.large (64/64 checks with on-chain SP1 ZK + NitroTPM session rotation + verifierd).",
+        "m6a.xlarge": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on AWS us-east-2 c6a.xlarge (62/62 checks) and m6a.large (64/64 checks with on-chain SP1 ZK + NitroTPM session rotation + verifierd)."
       }
     },
     "azure-sev-snp": {
       "measured_variants": [],
       "derived_variants": {
-        "Standard_DC2as_v5@firmware-5f6d23087f48a6b7e90ba879f5a7de06590630ac09c78a4106458a5e125a1993": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "Standard_DC2as_v5@firmware-f3030fc3d76d09ef2e7e51fd04c27bedf38d46ea430409e119a834fe5a361c7b": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "Standard_DC8ads_v5@firmware-5f6d23087f48a6b7e90ba879f5a7de06590630ac09c78a4106458a5e125a1993": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "Standard_DC8ads_v5@firmware-f3030fc3d76d09ef2e7e51fd04c27bedf38d46ea430409e119a834fe5a361c7b": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "Standard_DC8ads_v6@firmware-5f6d23087f48a6b7e90ba879f5a7de06590630ac09c78a4106458a5e125a1993": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware."
+        "Standard_DC2as_v5@firmware-5f6d23087f48a6b7e90ba879f5a7de06590630ac09c78a4106458a5e125a1993": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on Azure eastus Standard_DC2as_v5 (61/61 checks).",
+        "Standard_DC2as_v5@firmware-f3030fc3d76d09ef2e7e51fd04c27bedf38d46ea430409e119a834fe5a361c7b": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on Azure eastus Standard_DC2as_v5 (61/61 checks).",
+        "Standard_DC8ads_v5@firmware-5f6d23087f48a6b7e90ba879f5a7de06590630ac09c78a4106458a5e125a1993": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on Azure eastus Standard_DC2as_v5 (61/61 checks).",
+        "Standard_DC8ads_v5@firmware-f3030fc3d76d09ef2e7e51fd04c27bedf38d46ea430409e119a834fe5a361c7b": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on Azure eastus Standard_DC2as_v5 (61/61 checks).",
+        "Standard_DC8ads_v6@firmware-5f6d23087f48a6b7e90ba879f5a7de06590630ac09c78a4106458a5e125a1993": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on Azure eastus Standard_DC2as_v5 (61/61 checks)."
       }
     },
     "azure-tdx": {
       "measured_variants": [],
       "derived_variants": {
-        "Standard_DC16eds_v6": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "Standard_DC2es_v6": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "Standard_DC4eds_v6": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware."
+        "Standard_DC16eds_v6": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on Azure eastus Standard_DC2es_v6 (56/56 checks).",
+        "Standard_DC2es_v6": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on Azure eastus Standard_DC2es_v6 (56/56 checks).",
+        "Standard_DC4eds_v6": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on Azure eastus Standard_DC2es_v6 (56/56 checks)."
       }
     },
     "gcp-sev": {
-      "measured_variants": [
-        "g4-standard-48"
-      ],
-      "derived_variants": {}
+      "measured_variants": [],
+      "derived_variants": {
+        "g4-standard-48": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware and NVIDIA Blackwell GPU attestation verified on GCP europe-west4-a g4-standard-48 (63/63 checks with --require-gpu and CUDA verification)."
+      }
     },
     "gcp-sev-snp": {
       "measured_variants": [],
       "derived_variants": {
-        "n2d-standard-4": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware."
+        "n2d-standard-4": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; cross-verified live on GCP asia-southeast1-b n2d-standard-4 (v0.4.1, 62/62 checks)."
       }
     },
     "gcp-tdx": {
-      "measured_variants": [
-        "c3-standard-4"
-      ],
+      "measured_variants": [],
       "derived_variants": {
-        "c3-standard-176": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c3-standard-176-lssd": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c3-standard-22": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c3-standard-22-lssd": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c3-standard-4-lssd": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c3-standard-44": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c3-standard-44-lssd": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c3-standard-8": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c3-standard-8-lssd": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c3-standard-88": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c3-standard-88-lssd": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c4-standard-144": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c4-standard-16": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c4-standard-192": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c4-standard-2": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c4-standard-24": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c4-standard-32": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c4-standard-4": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c4-standard-48": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c4-standard-8": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware.",
-        "c4-standard-96": "Inferred from live v0.4.0-debug gcp-sev OS PCRs and historical v0.3.9-debug firmware measurements; cross-cloud inference verified 10/10 bit-for-bit on live gcp-tdx c3-standard-4 hardware."
+        "c3-standard-176": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c3-standard-176-lssd": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c3-standard-22": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c3-standard-22-lssd": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c3-standard-4": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c3-standard-4-lssd": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c3-standard-44": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c3-standard-44-lssd": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c3-standard-8": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c3-standard-8-lssd": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c3-standard-88": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c3-standard-88-lssd": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c4-standard-144": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c4-standard-16": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c4-standard-192": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c4-standard-2": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c4-standard-24": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c4-standard-32": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c4-standard-4": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c4-standard-48": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c4-standard-8": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks).",
+        "c4-standard-96": "Derived deterministically from v0.4.0-debug firmware measurements and v0.4.1-debug UKI/OS PCRs; live end-to-end hardware attestation verified on GCP asia-southeast1-b c3-standard-4 (59/59 checks, 9 format-17 workloads + 1 GiB persistence + verifierd) and europe-west4-a c4-standard-4 (57/57 checks)."
       }
     }
   },
   "measurement_pack_sha256": {
-    "automata-linux-v0.4.0-debug-all.measurement-pack.json": "5731fdad66d9aa38fad106455ae76df68df69ad18c498a0e05466eb9d567a957",
-    "automata-linux-v0.4.0-debug-all.measurement-pack.pubkey": "ad73aeba22a20783491c4f198f66086649b6344fc1a5c8219b53f137f9847a4c",
-    "automata-linux-v0.4.0-debug-all.measurement-pack.sig": "721ad52630098519c8b8c4943f3567e66065f87d99b572faf6b72715bc5db793",
-    "automata-linux-v0.4.0-debug-aws.measurement-pack.json": "13c6c66d249e8c6873ead560d5c06bc677e9a8d8bdb1507edc0bd225f0603b99",
-    "automata-linux-v0.4.0-debug-aws.measurement-pack.pubkey": "ad73aeba22a20783491c4f198f66086649b6344fc1a5c8219b53f137f9847a4c",
-    "automata-linux-v0.4.0-debug-aws.measurement-pack.sig": "08f136a3712efd44ebd0aec8e207ddaf9be9ffd1bb00b77e390c8ba82a396939",
-    "automata-linux-v0.4.0-debug-azure.measurement-pack.json": "e9029368d4b4e42ac315e2cbe0f5e4df1ecff3443667b7057a8445a44b9adbdd",
-    "automata-linux-v0.4.0-debug-azure.measurement-pack.pubkey": "ad73aeba22a20783491c4f198f66086649b6344fc1a5c8219b53f137f9847a4c",
-    "automata-linux-v0.4.0-debug-azure.measurement-pack.sig": "c7386de8e0b52a3a2dc5b47091a778fab4c7a8066fac932c41ce198958211323",
-    "automata-linux-v0.4.0-debug-gcp.measurement-pack.json": "ab4751042a5dd5cb16d8e4554cb8e95b319f240b43e0b704624b9527f6cfce89",
-    "automata-linux-v0.4.0-debug-gcp.measurement-pack.pubkey": "ad73aeba22a20783491c4f198f66086649b6344fc1a5c8219b53f137f9847a4c",
-    "automata-linux-v0.4.0-debug-gcp.measurement-pack.sig": "2e42a4cba9f8a5d877e3609c2204886c26fca255c430eafd6eb4162db4214d64",
-    "automata-linux-v0.4.0-debug-qemu.measurement-pack.json": "3291dd90bb01a8acf2838d2f1eeac95b4a2d1a4fd4c8008a5d5604772d9f5a20",
-    "automata-linux-v0.4.0-debug-qemu.measurement-pack.pubkey": "ad73aeba22a20783491c4f198f66086649b6344fc1a5c8219b53f137f9847a4c",
-    "automata-linux-v0.4.0-debug-qemu.measurement-pack.sig": "92860247808496680553df597b0f0b39f1996d82e4e7eeb8ffddea8a76260098"
+    "automata-linux-v0.4.1-debug-all.measurement-pack.json": "bd1f6577a7f1bbbb05b888ded080859e89edd37d2d4efdefe78948857b371fe1",
+    "automata-linux-v0.4.1-debug-all.measurement-pack.pubkey": "ad73aeba22a20783491c4f198f66086649b6344fc1a5c8219b53f137f9847a4c",
+    "automata-linux-v0.4.1-debug-all.measurement-pack.sig": "6d8e7eb0b402d29178deb74b297c2ffc103929b0ef5f0b14b57c458e8829b71c",
+    "automata-linux-v0.4.1-debug-aws.measurement-pack.json": "1c65dc7ef24ebdae20e80e220f23f33f15516e21ebd25151aec00132064209c7",
+    "automata-linux-v0.4.1-debug-aws.measurement-pack.pubkey": "ad73aeba22a20783491c4f198f66086649b6344fc1a5c8219b53f137f9847a4c",
+    "automata-linux-v0.4.1-debug-aws.measurement-pack.sig": "6ff4badfd289916fe90775a4923f87aa24f31633efa5bba1cd3a270239980459",
+    "automata-linux-v0.4.1-debug-azure.measurement-pack.json": "2e69f5f21ea4b26aef24e01f43c050af55da3b7d5303d0d3a7b661b881c6cac3",
+    "automata-linux-v0.4.1-debug-azure.measurement-pack.pubkey": "ad73aeba22a20783491c4f198f66086649b6344fc1a5c8219b53f137f9847a4c",
+    "automata-linux-v0.4.1-debug-azure.measurement-pack.sig": "aa50143391e1d09ee7c98a4e11b409bf7523ffc24ac1de8f63b0facae4d80bd4",
+    "automata-linux-v0.4.1-debug-gcp.measurement-pack.json": "79d3ff024db39d988e0254befa54daf9c52a3bf369c60204663fe715343a47ce",
+    "automata-linux-v0.4.1-debug-gcp.measurement-pack.pubkey": "ad73aeba22a20783491c4f198f66086649b6344fc1a5c8219b53f137f9847a4c",
+    "automata-linux-v0.4.1-debug-gcp.measurement-pack.sig": "dab071ce1e28007a0d1407e261b1d78cbe109d5d627d9060a9886542b09e606a",
+    "automata-linux-v0.4.1-debug-qemu.measurement-pack.json": "97b580e4fad5b442533936c1fbae0ac09ada0da2db524589feac8362d9f5f39a",
+    "automata-linux-v0.4.1-debug-qemu.measurement-pack.pubkey": "ad73aeba22a20783491c4f198f66086649b6344fc1a5c8219b53f137f9847a4c",
+    "automata-linux-v0.4.1-debug-qemu.measurement-pack.sig": "f3a91d18c63bea03e12fc3fd1a75fc18f660476fdcdf9ecb664192ff257641b9"
   },
   "archive_sha256": {
-    "automata-linux-v0.4.0-debug-all.atabi": "a09874042df321998e3b2a58bbf094629870bab0ff17eccf5c57e0039bead555",
-    "automata-linux-v0.4.0-debug-aws.atabi": "a745bd916fa341120d861232396a4daaf660961333d105b6f88aecb5f561a685",
-    "automata-linux-v0.4.0-debug-azure.atabi": "cf85a6042a1eefe17a08ee24ce00245e0ffa1f8f609428308f6068994f3159f9",
-    "automata-linux-v0.4.0-debug-gcp.atabi": "4883a55326fb6f768c1b8a236aa964e7a6ed6e941c1ed56051c84cf533857da8",
-    "automata-linux-v0.4.0-debug-qemu.atabi": "c457d5877cd1de836a27fc01cf6e3c8cfe46e50415be2d9765c789772c91b3fd"
+    "automata-linux-v0.4.1-debug-all.atabi": "73049e19735b77e792b09597713322eede923d50091dc330028ade72e1286e7c",
+    "automata-linux-v0.4.1-debug-aws.atabi": "d961046ce608f5e4bbea4c517d3484998a32eac189d93732efc4e3d0fb4dea7d",
+    "automata-linux-v0.4.1-debug-azure.atabi": "ca8c04b18f6ccdcd1ab1eeb17d68aac390900a98e525dcfdf4c001159777190e",
+    "automata-linux-v0.4.1-debug-gcp.atabi": "f79bd8e10f0a21ad1215e296b712105293a09c40ca110af4c7ed4dbdbab85008",
+    "automata-linux-v0.4.1-debug-qemu.atabi": "4c7c988a73c679de835a5a6698f86e786979666e53e03546944c2c4975310229"
   },
   "archive_contents": {
-    "automata-linux-v0.4.0-debug-all.atabi": {
+    "automata-linux-v0.4.1-debug-all.atabi": {
       "manifest": {
         "meta": {
           "format": 2,
           "name": "automata-linux",
-          "version": "v0.4.0-debug",
+          "version": "v0.4.1-debug",
           "platforms": [
             "gcp",
             "aws",
@@ -1695,28 +1694,28 @@
       },
       "entries": {
         "manifest.toml": {
-          "sha256": "25a4d576a28b64bcbfdd8234c73cdf0864e1dc7828dbdab1c58d23f23e89ab60",
+          "sha256": "af71e7a26862d8365b4081e5bb05dc7050870d1793498cd32d7db17f70c9a226",
           "size": 130
         },
         "baseimage.toml": {
-          "sha256": "50b399a19aa5bf956e959b3f42297fbf3a687e1677cad53d2b02233c99db7aef",
+          "sha256": "c7938229798a7eea0da948cc8beb56176d85750a40a1ea137f6e855d2fe14f66",
           "size": 2969
         },
         "disk_images/aws_disk.vmdk": {
-          "sha256": "744254da6c91cb64a66c331b5c26388cb6281170460f8194261b73412692a91d",
-          "size": 354277376
+          "sha256": "9ab60fecc9b207d0d50341b9a5be45e515ebb7bebc6a98cb362db2120e231c21",
+          "size": 354892288
         },
         "disk_images/azure_disk.vhd": {
-          "sha256": "ac1d97c957c290adeb3d4a4d00e500f6331f2518e0e5da9301d32c8bb7fd4f14",
+          "sha256": "f57287ee9512739d3ef775072c0edd50c7fa8f7d72f6a1668d9a7c6db8e70e5b",
           "size": 2147484160
         },
         "disk_images/gcp_disk.tar.gz": {
-          "sha256": "cad63a7e700e2e42e066d9f5837cbfd5abae6d1856ed08c9470dbec7e1fa8055",
-          "size": 344771468
+          "sha256": "5edc3bcd56f2ebb3c56d88b58b34bbb699c36d32cb542083f04e1349ed559b11",
+          "size": 345469272
         },
         "disk_images/qemu_disk.qcow2": {
-          "sha256": "ab025b3a3a24dd2a9905624158f838ca68a56c2d285645470b52c30de3b12402",
-          "size": 873529344
+          "sha256": "1d14333de1fbc7a5d7ef6af03ccb30034aead357ed4d8f7debca5b746aaceb88",
+          "size": 870252544
         },
         "secure_boot_certs/KEK.crt": {
           "sha256": "af24738b049cb002d8a25b150758290af55fca7aa20725e23c2cbc450c14f429",
@@ -1740,12 +1739,12 @@
         }
       }
     },
-    "automata-linux-v0.4.0-debug-aws.atabi": {
+    "automata-linux-v0.4.1-debug-aws.atabi": {
       "manifest": {
         "meta": {
           "format": 2,
           "name": "automata-linux",
-          "version": "v0.4.0-debug",
+          "version": "v0.4.1-debug",
           "platforms": [
             "aws"
           ]
@@ -1753,16 +1752,16 @@
       },
       "entries": {
         "manifest.toml": {
-          "sha256": "db13dec577b6aa8e4a0284e692462cb80c103bfe22795f3da44c0ef6891d8aeb",
+          "sha256": "82b258b17dd50466cee10a63a542d66b503f196bf1f74bf6f0e77c0626cd915c",
           "size": 87
         },
         "baseimage.toml": {
-          "sha256": "50b399a19aa5bf956e959b3f42297fbf3a687e1677cad53d2b02233c99db7aef",
+          "sha256": "c7938229798a7eea0da948cc8beb56176d85750a40a1ea137f6e855d2fe14f66",
           "size": 2969
         },
         "disk_images/aws_disk.vmdk": {
-          "sha256": "744254da6c91cb64a66c331b5c26388cb6281170460f8194261b73412692a91d",
-          "size": 354277376
+          "sha256": "9ab60fecc9b207d0d50341b9a5be45e515ebb7bebc6a98cb362db2120e231c21",
+          "size": 354892288
         },
         "secure_boot_certs/KEK.crt": {
           "sha256": "af24738b049cb002d8a25b150758290af55fca7aa20725e23c2cbc450c14f429",
@@ -1786,12 +1785,12 @@
         }
       }
     },
-    "automata-linux-v0.4.0-debug-azure.atabi": {
+    "automata-linux-v0.4.1-debug-azure.atabi": {
       "manifest": {
         "meta": {
           "format": 2,
           "name": "automata-linux",
-          "version": "v0.4.0-debug",
+          "version": "v0.4.1-debug",
           "platforms": [
             "azure"
           ]
@@ -1799,15 +1798,15 @@
       },
       "entries": {
         "manifest.toml": {
-          "sha256": "d22b9e8d195c6cac8fa8ca7ffcfc46be1c2cf8ae0038dbdb8f677de76d339f7e",
+          "sha256": "73f2d0f21d074912d3f84c0a7a21abb1eb4929d51ce4bd184c9e87a0c1379c82",
           "size": 89
         },
         "baseimage.toml": {
-          "sha256": "50b399a19aa5bf956e959b3f42297fbf3a687e1677cad53d2b02233c99db7aef",
+          "sha256": "c7938229798a7eea0da948cc8beb56176d85750a40a1ea137f6e855d2fe14f66",
           "size": 2969
         },
         "disk_images/azure_disk.vhd": {
-          "sha256": "ac1d97c957c290adeb3d4a4d00e500f6331f2518e0e5da9301d32c8bb7fd4f14",
+          "sha256": "f57287ee9512739d3ef775072c0edd50c7fa8f7d72f6a1668d9a7c6db8e70e5b",
           "size": 2147484160
         },
         "secure_boot_certs/KEK.crt": {
@@ -1832,12 +1831,12 @@
         }
       }
     },
-    "automata-linux-v0.4.0-debug-gcp.atabi": {
+    "automata-linux-v0.4.1-debug-gcp.atabi": {
       "manifest": {
         "meta": {
           "format": 2,
           "name": "automata-linux",
-          "version": "v0.4.0-debug",
+          "version": "v0.4.1-debug",
           "platforms": [
             "gcp"
           ]
@@ -1845,16 +1844,16 @@
       },
       "entries": {
         "manifest.toml": {
-          "sha256": "68f34f3b15962186248efcf864ac13fbce514e261dba04886e5ce68d72e9c30a",
+          "sha256": "2dbf7112c4c487ec7eb5a7b97e954436f496de0ef58216c469a8733d28f9affc",
           "size": 87
         },
         "baseimage.toml": {
-          "sha256": "50b399a19aa5bf956e959b3f42297fbf3a687e1677cad53d2b02233c99db7aef",
+          "sha256": "c7938229798a7eea0da948cc8beb56176d85750a40a1ea137f6e855d2fe14f66",
           "size": 2969
         },
         "disk_images/gcp_disk.tar.gz": {
-          "sha256": "cad63a7e700e2e42e066d9f5837cbfd5abae6d1856ed08c9470dbec7e1fa8055",
-          "size": 344771468
+          "sha256": "5edc3bcd56f2ebb3c56d88b58b34bbb699c36d32cb542083f04e1349ed559b11",
+          "size": 345469272
         },
         "secure_boot_certs/KEK.crt": {
           "sha256": "af24738b049cb002d8a25b150758290af55fca7aa20725e23c2cbc450c14f429",
@@ -1878,12 +1877,12 @@
         }
       }
     },
-    "automata-linux-v0.4.0-debug-qemu.atabi": {
+    "automata-linux-v0.4.1-debug-qemu.atabi": {
       "manifest": {
         "meta": {
           "format": 2,
           "name": "automata-linux",
-          "version": "v0.4.0-debug",
+          "version": "v0.4.1-debug",
           "platforms": [
             "qemu"
           ]
@@ -1891,16 +1890,16 @@
       },
       "entries": {
         "manifest.toml": {
-          "sha256": "8cddf524ec12b6d8e4593ad296b9cd141391047e2434c7412846650c4697096a",
+          "sha256": "83943ad519ae7cdfb40a3455b57faa631a8ac5aabee9f84cd769ef31f96af17c",
           "size": 88
         },
         "baseimage.toml": {
-          "sha256": "50b399a19aa5bf956e959b3f42297fbf3a687e1677cad53d2b02233c99db7aef",
+          "sha256": "c7938229798a7eea0da948cc8beb56176d85750a40a1ea137f6e855d2fe14f66",
           "size": 2969
         },
         "disk_images/qemu_disk.qcow2": {
-          "sha256": "ab025b3a3a24dd2a9905624158f838ca68a56c2d285645470b52c30de3b12402",
-          "size": 873529344
+          "sha256": "1d14333de1fbc7a5d7ef6af03ccb30034aead357ed4d8f7debca5b746aaceb88",
+          "size": 870252544
         },
         "secure_boot_certs/KEK.crt": {
           "sha256": "af24738b049cb002d8a25b150758290af55fca7aa20725e23c2cbc450c14f429",
@@ -1928,26 +1927,26 @@
   "release_assets": [
     "RELEASE-NOTES.md",
     "SHA256SUMS",
-    "automata-linux-v0.4.0-debug-all.atabi",
-    "automata-linux-v0.4.0-debug-all.measurement-pack.json",
-    "automata-linux-v0.4.0-debug-all.measurement-pack.pubkey",
-    "automata-linux-v0.4.0-debug-all.measurement-pack.sig",
-    "automata-linux-v0.4.0-debug-aws.atabi",
-    "automata-linux-v0.4.0-debug-aws.measurement-pack.json",
-    "automata-linux-v0.4.0-debug-aws.measurement-pack.pubkey",
-    "automata-linux-v0.4.0-debug-aws.measurement-pack.sig",
-    "automata-linux-v0.4.0-debug-azure.atabi",
-    "automata-linux-v0.4.0-debug-azure.measurement-pack.json",
-    "automata-linux-v0.4.0-debug-azure.measurement-pack.pubkey",
-    "automata-linux-v0.4.0-debug-azure.measurement-pack.sig",
-    "automata-linux-v0.4.0-debug-gcp.atabi",
-    "automata-linux-v0.4.0-debug-gcp.measurement-pack.json",
-    "automata-linux-v0.4.0-debug-gcp.measurement-pack.pubkey",
-    "automata-linux-v0.4.0-debug-gcp.measurement-pack.sig",
-    "automata-linux-v0.4.0-debug-qemu.atabi",
-    "automata-linux-v0.4.0-debug-qemu.measurement-pack.json",
-    "automata-linux-v0.4.0-debug-qemu.measurement-pack.pubkey",
-    "automata-linux-v0.4.0-debug-qemu.measurement-pack.sig",
+    "automata-linux-v0.4.1-debug-all.atabi",
+    "automata-linux-v0.4.1-debug-all.measurement-pack.json",
+    "automata-linux-v0.4.1-debug-all.measurement-pack.pubkey",
+    "automata-linux-v0.4.1-debug-all.measurement-pack.sig",
+    "automata-linux-v0.4.1-debug-aws.atabi",
+    "automata-linux-v0.4.1-debug-aws.measurement-pack.json",
+    "automata-linux-v0.4.1-debug-aws.measurement-pack.pubkey",
+    "automata-linux-v0.4.1-debug-aws.measurement-pack.sig",
+    "automata-linux-v0.4.1-debug-azure.atabi",
+    "automata-linux-v0.4.1-debug-azure.measurement-pack.json",
+    "automata-linux-v0.4.1-debug-azure.measurement-pack.pubkey",
+    "automata-linux-v0.4.1-debug-azure.measurement-pack.sig",
+    "automata-linux-v0.4.1-debug-gcp.atabi",
+    "automata-linux-v0.4.1-debug-gcp.measurement-pack.json",
+    "automata-linux-v0.4.1-debug-gcp.measurement-pack.pubkey",
+    "automata-linux-v0.4.1-debug-gcp.measurement-pack.sig",
+    "automata-linux-v0.4.1-debug-qemu.atabi",
+    "automata-linux-v0.4.1-debug-qemu.measurement-pack.json",
+    "automata-linux-v0.4.1-debug-qemu.measurement-pack.pubkey",
+    "automata-linux-v0.4.1-debug-qemu.measurement-pack.sig",
     "release-provenance.json"
   ]
 }

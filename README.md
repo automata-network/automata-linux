@@ -1,9 +1,9 @@
-# Automata Linux v0.4.0-debug
+# Automata Linux v0.4.1-debug
 
-The debug image enables console logging and serial root access. Anyone with console access can read workload data and secrets. Use this image for debugging. Hardware attestation still requires hardware debug mode to be disabled. Workloads require manifest format 17. Use atakit CLI v0.7.9 (`305d323`) or newer.
+The debug image enables console logging and serial root access. Anyone with console access can read workload data and secrets. Use this image for debugging. Hardware attestation still requires hardware debug mode to be disabled. Workloads require manifest format 17. Use atakit CLI v0.8.1 (`c4a1e63`) or newer.
 
 ```sh
-atakit image pull automata-linux:v0.4.0-debug
+atakit image pull automata-linux:v0.4.1-debug
 ```
 
 ## Supported machines
@@ -34,7 +34,7 @@ The verifier checks the archive hashes, signatures and release metadata. Before 
 
 ## Runtime settings
 
-Container images use Option A storage directly on `/atakit-portal/containers` (scaling with `--boot-disk-size`), while `baby-containers.image-store-size-mib` bounds retained baby-container images. CPU placement selects guest CPUs. Idle and frequency controls depend on what the provider exposes. The default and maximum open-file limit are 1,048,576.
+Container images use Podman 6.2.1 with rootless `pasta` networking and Option A storage directly on `/atakit-portal/containers` (scaling with `--boot-disk-size`), while `baby-containers.image-store-size-mib` bounds retained baby-container images. Portal serves TLS 1.3 `X25519MLKEM768` with format-3 EKM channel binding and exposes the measured workload manifest read-only over the guest Unix socket (`GET /manifest`). CPU placement selects guest CPUs. Idle and frequency controls depend on what the provider exposes. The default and maximum open-file limit are 1,048,576.
 
 The release tag identifies this documentation. The image sources are private. Provenance records the original build revisions, binary hashes, and which measurements were directly observed or inferred. Build timestamps normalized to the Unix epoch support reproducibility.
 
