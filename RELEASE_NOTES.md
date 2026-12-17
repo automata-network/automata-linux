@@ -1,17 +1,59 @@
-# Automata Linux v0.4.1-debug
+# Automata Linux v0.4.2-debug
 
-Workloads use manifest format 17. Console output and system logging are enabled for this image.
+**Use this image only for debugging.** It enables serial output, Portal diagnostics and a root shell. Anyone with console access can read workload data and secrets. Keep production secrets off this image.
+The signed cloud policies require hardware debug mode to be disabled.
 
-## Highlights
+Use Atakit CLI **v0.8.2**. Rebuild workloads with `format = 18` in
+`atakit-workload.toml` and update their trusted measurements. Portal requires
+format 18 on initial startup and after reboot. It rejects format 17 archives.
 
-- **Post-quantum TLS 1.3 & format-3 EKM channel binding (`atakit-portal` `3c51cba`, `atakit-ng` `c4a1e63`):** Enforces TLS 1.3 `X25519MLKEM768` and binds `/tls-attestation` format 3 to the connection's TLS Exported Keying Material (EKM).
-- **Podman 6.2.1 container runtime & `pasta` networking:** Upgrades the in-CVM container stack to Podman `6.2.1`, Netavark `2.1.0`, Aardvark-DNS `2.1.0`, and rootless `pasta` with synthetic IPv4 subnet (`198.19.255.2/30`) for internal-IP parity.
-- **Read-only guest UDS `GET /manifest` (`atakit-portal` `3c51cba`):** Exposes the exact canonical measured workload manifest bytes read-only over the guest Portal Unix socket (single-read supervisor binding freeze, zero TOCTOU, zero unmeasured secrets).
-- **Portal ingress & upload hardening:** Adds ALPN preface timeout, per-peer-IP connection cap (64/256), per-response HTTP/2 stall deadline (60s), two-tier idle timeout (30s/300s), bounded PAX/tar headers, and streaming baby-container upload limits.
-- **Atakit CLI `v0.8.1` (`c4a1e63`):** Adds AMD KDS VCEK caching with jittered 429 retry/backoff, `--passphrase-file` / `--passphrase-fd` disk unlock with strict PCR23 & signed workload trust-pack policy enforcement, `--no-chain` / `chain = ""` target overrides, `atakit trust-pack fetch-roots`, and strict canonical hash-ordering for `workload-spec.json`.
+## Automatic registration
+
+Portal starts the owner authorization window immediately before signing,
+after it generates the proofs. The default window remains 300 seconds.
+For caller-authorized operations, Portal keeps the original deadline.
+The workload's `sessionTtl` still controls the registered session lifetime.
+
+Use revision 4 of the measurement pack for this archive.
+AWS SEV-SNP verification requires both SHA-256 and SHA-384.
+
+## Workload changes
+
+- Set `shm-size` on the main container, a dependency or a baby container
+  slot. Each container has a private `/dev/shm` with a default limit of
+  `64MB`. Use whole numbers from `1MB` to `128GB` in binary units.
+  For example, `shm-size = "1GB"` allows up to 1 GiB. This limit reserves
+  no memory. Size the VM for simultaneous use across containers.
+- Declare temporary directories under `[shared-dirs.<name>]` and grant
+  access to specific services. A parent can share a Unix socket with
+  a dependency and keep it private from baby containers.
+- Set `network` per baby container slot. The default `parent` shares the
+  selected parent service's network. Use `none` for loopback only or
+  `workload` for a separate address and DNS name on the workload network.
+  A shared socket can still carry traffic with `network = "none"`.
+
+Both workload measurements cover these settings. They do not cover
+runtime directory contents or socket traffic.
+
+## Companion tools
+
+Atakit CLI v0.8.2 accepts signed trust packs for cloud verification and
+unmeasured data updates. Azure image uploads share one storage account
+per subscription and region. Each image reference has its own disk path.
+Removing a gallery version retains its uploaded disk and may incur storage charges.
+
+Workloads can use verifierd v0.1.0 as a separate dependency. Each request
+supplies a live Portal target or a session bundle and selects chain verification
+or signed trust packs. The API uses JSON with unpadded base64url for binary data.
 
 ## Archives and verification
 
-Choose `all` for the complete archive, or choose `aws`, `azure`, `gcp` or `qemu` for a single disk format. Each archive has its own signed measurement pack carrying all 6 cloud profiles and 44 machine and firmware variants (`aws-sev-snp`, `azure-sev-snp`, `azure-tdx`, `gcp-sev-snp`, `gcp-tdx`, and `gcp-sev`).
+Choose `all` for all disk formats, or use `aws`, `azure`, `gcp` or `qemu`
+for a single format. QEMU is for local development. Each archive has its own
+signed measurement pack covering six cloud profiles and 44 machine and
+firmware variants. Check the selected variant against the signed policy.
 
-Check `SHA256SUMS` with `sha256sum -c SHA256SUMS`. Verify the pack signature with the trusted publisher public key and match the signed `archive_sha256` to the archive you use.
+Check `SHA256SUMS` with `sha256sum --check SHA256SUMS`. Run
+`scripts/verify-release.py` from the matching signed documentation tag
+with an independently trusted publisher public key. Verify fresh hardware
+evidence and the workload policy before sharing sensitive data.
