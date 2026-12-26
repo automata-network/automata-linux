@@ -1,50 +1,43 @@
-# Automata Linux v0.4.2
+# Automata Linux v0.4.3
 
 This image disables the serial shell, guest console output and Portal logging.
 The signed cloud policies require hardware debug mode to be disabled.
 
-Use Atakit CLI **v0.8.2**. Rebuild workloads with `format = 18` in
+Use Atakit CLI **v0.8.4**. Rebuild workloads with `format = 19` in
 `atakit-workload.toml` and update their trusted measurements. Portal requires
-format 18 on initial startup and after reboot. It rejects format 17 archives.
+format 19 on initial startup and after reboot. It rejects format 18 archives.
 
-## Automatic registration
+## Format 19 workload features
 
-Portal starts the owner authorization window immediately before signing,
-after it generates the proofs. The default window remains 300 seconds.
-For caller-authorized operations, Portal keeps the original deadline.
-The workload's `sessionTtl` still controls the registered session lifetime.
+- **In-place cold workload updates (`v1 -> v2`)**: Signed upgrade tickets,
+  Mode A workload-controlled drain and reboot (`/update/ready`) with probation
+  confirmation (`/update/confirm`), automatic rollback on confirm timeout, and
+  `PolicyOR` TPM-sealed `[disks]` handover. Works with `rootfs = "read-only"`
+  operator baby containers under `rootfs-encryption = "tpm-integrity"`;
+  `rootfs = "writable"` encrypted baby-root handover is rejected in this release.
+- **2-of-3 recovery publisher rotation**: Measured `[recovery]` quorum policy
+  supporting emergency publisher key rotation while preserving encrypted disks
+  and TPM NV counters, plus rolling-recovery peer attestation via signed
+  `endorsement.json` bundles.
+- **TPM 2.0 NV monotonic counters**: Measured `[counters.<name>]` declarations
+  with writer allowlists, compare-and-swap increments over the Portal Unix
+  socket, and automatic write-gating during update probation.
+- **Container resource limits and graceful stop budgets**: Measured `memory`,
+  `pids-limit`, and `stop-timeout` settings for the main service, dependencies,
+  and baby-container slots.
 
-Use revision 2 of the measurement pack for this archive.
+Use revision 1 of the measurement pack for this archive.
 AWS SEV-SNP verification requires both SHA-256 and SHA-384.
-
-## Workload changes
-
-- Set `shm-size` on the main container, a dependency or a baby container
-  slot. Each container has a private `/dev/shm` with a default limit of
-  `64MB`. Use whole numbers from `1MB` to `128GB` in binary units.
-  For example, `shm-size = "1GB"` allows up to 1 GiB. This limit reserves
-  no memory. Size the VM for simultaneous use across containers.
-- Declare temporary directories under `[shared-dirs.<name>]` and grant
-  access to specific services. A parent can share a Unix socket with
-  a dependency and keep it private from baby containers.
-- Set `network` per baby container slot. The default `parent` shares the
-  selected parent service's network. Use `none` for loopback only or
-  `workload` for a separate address and DNS name on the workload network.
-  A shared socket can still carry traffic with `network = "none"`.
-
-Both workload measurements cover these settings. They do not cover
-runtime directory contents or socket traffic.
 
 ## Companion tools
 
-Atakit CLI v0.8.2 accepts signed trust packs for cloud verification and
-unmeasured data updates. Azure image uploads share one storage account
-per subscription and region. Each image reference has its own disk path.
-Removing a gallery version retains its uploaded disk and may incur storage charges.
-
-Workloads can use verifierd v0.1.0 as a separate dependency. Each request
-supplies a live Portal target or a session bundle and selects chain verification
-or signed trust packs. The API uses JSON with unpadded base64url for binary data.
+- **Atakit CLI v0.8.4** adds Format 19 workload builds, external signer support
+  (`--sign-command` with X.509 SPKI PEM public keys and ASN.1 DER signatures),
+  in-place workload update commands (`atakit upgrade-ticket`, `atakit cloud workload
+  update`), and unified recovery signing (`atakit workload recovery sign`).
+- **`atakit-verifierd` v0.2.0** (`ghcr.io/automata-network/atakit-verifierd@sha256:b17ddd1254d8798502a430018f98df1de5ec50ca1bfaa59d4f5af320577a6eff`) adds Format 19 trust-pack verification, rolling-recovery
+  `publisher_endorsement` peer attestation, and configurable AMD KDS mirror
+  support (`VERIFIERD_AMD_KDS_URL` / `amd-kds-url`).
 
 ## Archives and verification
 

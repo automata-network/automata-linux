@@ -1,18 +1,17 @@
-# Automata Linux v0.4.2
+# Automata Linux v0.4.3
 
 This image disables the serial shell, guest console output and Portal logging.
 The signed cloud policies require hardware debug mode to be disabled.
 
-Use Atakit CLI **v0.8.2**. Rebuild workloads with `format = 18` in
+Use Atakit CLI **v0.8.4**. Rebuild workloads with `format = 19` in
 `atakit-workload.toml` and update their trusted measurements. Portal requires
-format 18 on initial startup and after reboot. It rejects format 17 archives.
-
+format 19 on initial startup and after reboot. It rejects format 18 archives.
 
 ```sh
-atakit image pull automata-linux:v0.4.2
+atakit image pull automata-linux:v0.4.3
 ```
 
-The base image ID is `0xc7a33cc75b81ea609dd777f4005d930620f63aef8c50934e5ac93de8731d34df`
+The base image ID is `0x08a5184ddae62107fe1cf71fc2a84b61d9758d021789b95024f14dd5320e6c59`
 
 ## Supported machines
 
@@ -46,33 +45,30 @@ metadata. The trusted key must come from an independent source. Verify the
 running VM's fresh evidence and the signed workload and image policies
 before sharing sensitive data.
 
-## Automatic registration
+## Format 19 and workload changes
 
-Portal starts the owner authorization window immediately before signing,
-after it generates the proofs. The default window remains 300 seconds.
-For caller-authorized operations, Portal keeps the original deadline.
-The workload's `sessionTtl` still controls the registered session lifetime.
+- **In-place cold workload updates (`v1 -> v2`)**: Stage signed upgrade tickets,
+  coordinate graceful shutdown via Mode A (`/update/ready` + `/update/confirm`),
+  preserve TPM-sealed `[disks]` across reboot via `PolicyOR` handover, and
+  automatically roll back to the last confirmed generation if confirmation times
+  out. Supported with `rootfs = "read-only"` operator baby containers under
+  `rootfs-encryption = "tpm-integrity"` (`rootfs = "writable"` encrypted baby
+  roots are rejected during staging).
+- **2-of-3 recovery publisher key rotation**: Workloads can declare a measured
+  `[recovery]` quorum policy to authorize publisher key rotation via signed
+  recovery upgrade tickets and rolling-recovery peer endorsements
+  (`endorsement.json`), preserving encrypted disks and TPM NV counters across
+  publisher changes.
+- **TPM 2.0 NV monotonic counters (`[counters.<name>]`)**: Named workload
+  counters backed by a single hardware TPM NV counter (`0x01400010`) with
+  per-counter writer allowlists, compare-and-swap increments, and probation
+  write-gating (`HTTP 409 update_in_progress`) until an update is confirmed.
+- **Per-service resource limits & shutdown budgets**: Measured `memory`,
+  `pids-limit`, and `stop-timeout` settings on the main container, dependencies,
+  and baby-container slots.
 
-Use revision 2 of the measurement pack for this archive.
+Use revision 1 of the measurement pack for this archive.
 AWS SEV-SNP verification requires both SHA-256 and SHA-384.
-
-## Workload changes
-
-- Set `shm-size` on the main container, a dependency or a baby container
-  slot. Each container has a private `/dev/shm` with a default limit of
-  `64MB`. Use whole numbers from `1MB` to `128GB` in binary units.
-  For example, `shm-size = "1GB"` allows up to 1 GiB. This limit reserves
-  no memory. Size the VM for simultaneous use across containers.
-- Declare temporary directories under `[shared-dirs.<name>]` and grant
-  access to specific services. A parent can share a Unix socket with
-  a dependency and keep it private from baby containers.
-- Set `network` per baby container slot. The default `parent` shares the
-  selected parent service's network. Use `none` for loopback only or
-  `workload` for a separate address and DNS name on the workload network.
-  A shared socket can still carry traffic with `network = "none"`.
-
-Both workload measurements cover these settings. They do not cover
-runtime directory contents or socket traffic.
 
 ## Runtime settings
 
