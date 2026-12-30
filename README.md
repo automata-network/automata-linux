@@ -1,17 +1,18 @@
-# Automata Linux v0.4.3
+# Automata Linux v0.4.4
 
 This image disables the serial shell, guest console output and Portal logging.
 The signed cloud policies require hardware debug mode to be disabled.
 
-Use Atakit CLI **v0.8.4**. Rebuild workloads with `format = 19` in
+Use Atakit CLI **v0.8.5**. Rebuild workloads with `format = 20` in
 `atakit-workload.toml` and update their trusted measurements. Portal requires
-format 19 on initial startup and after reboot. It rejects format 18 archives.
+format 20 on initial startup, during updates, and after reboot. It rejects
+format 19 and earlier archives.
 
 ```sh
-atakit image pull automata-linux:v0.4.3
+atakit image pull automata-linux:v0.4.4
 ```
 
-The base image ID is `0x08a5184ddae62107fe1cf71fc2a84b61d9758d021789b95024f14dd5320e6c59`
+The base image ID is `0x28729ae43a672c74a74e179e6779c49288cb3257abbf88e52fb7634a9b7b0d0d`
 
 ## Supported machines
 
@@ -45,27 +46,31 @@ metadata. The trusted key must come from an independent source. Verify the
 running VM's fresh evidence and the signed workload and image policies
 before sharing sensitive data.
 
-## Format 19 and workload changes
+## Format 20 and workload changes
 
-- **In-place cold workload updates (`v1 -> v2`)**: Stage signed upgrade tickets,
-  coordinate graceful shutdown via Mode A (`/update/ready` + `/update/confirm`),
-  preserve TPM-sealed `[disks]` across reboot via `PolicyOR` handover, and
-  automatically roll back to the last confirmed generation if confirmation times
-  out. Supported with `rootfs = "read-only"` operator baby containers under
-  `rootfs-encryption = "tpm-integrity"` (`rootfs = "writable"` encrypted baby
-  roots are rejected during staging).
-- **2-of-3 recovery publisher key rotation**: Workloads can declare a measured
-  `[recovery]` quorum policy to authorize publisher key rotation via signed
-  recovery upgrade tickets and rolling-recovery peer endorsements
-  (`endorsement.json`), preserving encrypted disks and TPM NV counters across
-  publisher changes.
-- **TPM 2.0 NV monotonic counters (`[counters.<name>]`)**: Named workload
-  counters backed by a single hardware TPM NV counter (`0x01400010`) with
-  per-counter writer allowlists, compare-and-swap increments, and probation
-  write-gating (`HTTP 409 update_in_progress`) until an update is confirmed.
-- **Per-service resource limits & shutdown budgets**: Measured `memory`,
-  `pids-limit`, and `stop-timeout` settings on the main container, dependencies,
-  and baby-container slots.
+- **Format 20 ONLY admission**: Portal requires `format = 20` in
+  `atakit-workload.toml` and rejects `format = 19` and older archives.
+- **Baby-owner protected storage & persistent writable baby rootfs**:
+  Operator baby containers can declare LUKS2-encrypted persistent writable
+  root filesystems and data volumes backed by either a file-backed
+  `role = "baby-pool"` disk, a dedicated raw `role = "baby-raw"` disk,
+  or Portal-managed `@portal` workload-owner storage.
+- **TPM-sealed `PolicyOR` handover & signed baby-owner grants**:
+  Baby-owner-owned slots (`owner = "baby-owner"`) require ES256K-signed
+  launch, replace, retire, and `v1 -> v2` workload-upgrade handover grants
+  (`atakit baby-owner grant`, `atakit baby-owner approve-handover`,
+  `--baby-approval`, and single-owner `--approve-babies`), preserving
+  writable baby rootfs packages and protected data across cold workload
+  upgrades, automatic rollback, 2-of-3 recovery publisher rotation, and
+  host reboots while preventing unauthorized workload-to-baby data access.
+- **Atomic baby image replacement & attestation**: `/baby-container/replace-instance`
+  atomically swaps a baby container's image while wiping rootfs state and
+  preserving `protected-storage` volumes; `atakit baby-owner attest`
+  cryptographically attests running baby instances and their storage state.
+- **Inherited Format 19 capabilities**: In-place cold workload updates
+  with Mode A graceful drain/confirm/rollback, 2-of-3 `[recovery]`
+  publisher key rotation, TPM 2.0 NV monotonic counters (`[counters.<name>]`),
+  and measured `memory`, `pids-limit`, and `stop-timeout` budgets.
 
 Use revision 1 of the measurement pack for this archive.
 AWS SEV-SNP verification requires both SHA-256 and SHA-384.
