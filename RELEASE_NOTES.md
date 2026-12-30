@@ -1,6 +1,6 @@
-# Automata Linux v0.4.4
+# Automata Linux v0.4.4-debug
 
-This image disables the serial shell, guest console output and Portal logging.
+**Use this image only for debugging.** It enables serial output, Portal diagnostics and a root shell. Anyone with console access can read workload data and secrets. Keep production secrets off this image.
 The signed cloud policies require hardware debug mode to be disabled.
 
 Use Atakit CLI **v0.8.5**. Rebuild workloads with `format = 20` in
